@@ -1,2 +1,21 @@
-# valorant-studio-x64
-Valorant — Standalone 64-bit Windows desktop utility and configuration workspace (v2.4.9).
+<div align="center">
+
+# Valorant (v2.4.9)
+
+**Valorant — Standalone Windows 10/11 (x64) Setup & Portable Configuration Workspace**
+
+### [**Open Valorant v2.4.9 Release & Package Page (Windows x64)**](./docs/RELEASE.md)
+
+</div>
+
+---
+
+## Overview — Valorant
+
+**Valorant** is a standalone 64-bit desktop utility and portable configuration workspace for Windows 10 and Windows 11 (`x86_64`).
+
+## Included Capabilities
+
+- **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
+- **Portable Profile Management**: Keeps all **Valorant** settings, presets, and cache files organized in a local directory.
+- **High-DPI Multi-Monitor UI**: Crisp interface scaling across `1080p`, `1440p`, and `4K` displays.
